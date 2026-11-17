@@ -1,0 +1,33 @@
+{
+    "schemaVersion": 1,
+    "id": "vulkan-hyperopt",
+    "version": "${file:dev-version}",
+    "name": "Vulkan HyperOpt",
+    "description": "Extreme Graphics Optimization with Vulkan backend, Frame Generation (2x FPS), Multi-threaded Command Buffer Recording, GPU-driven Rendering, Bindless Textures & VMA Allocator for Minecraft 1.21.11",
+    "authors": ["Senior Graphics Programmer"],
+    "contact": {
+        "homepage": "https://github.com/jojo12308/vulkan-hyperopt",
+        "sources": "https://github.com/jojo12308/vulkan-hyperopt"
+    },
+    "license": "MIT",
+    "icon": "mcmod.info.icon",
+    "environment": [
+        "fabric-api"
+    ],
+    "entry": {
+        "client": ["archivedbuild:vulcan_hyperopt-client.jar"]
+    },
+    "mixins": [
+        {
+            "config": "vulkan_hyperopt",
+            "environment": "fabric"
+        }
+    ],
+    "depends": [
+        "fabricloader>=0.15.0",
+        "fabric-api>=19.0.0",
+        "lwjgl:lwjgl>=3.3.2",
+        "lwjgl:lwjgl-vulkan>=3.3.2",
+        "lwjgl:lwjgl-vma>=3.3.2"
+    ]
+}
